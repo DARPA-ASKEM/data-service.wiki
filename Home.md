@@ -1,1 +1,3 @@
-Welcome to the data-store-api wiki!
+Welcome to the Data Store API wiki!
+
+- [Data Model](./Data_Model)
